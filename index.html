@@ -78,6 +78,22 @@
     .highlight h3{margin:0 0 12px;color:var(--green);font:700 22px Georgia,serif}
     .highlight ul{padding-left:20px;margin:0;color:#52635d}
     .highlight li{padding:5px 0}
+    .about-aside,.market-aside{display:flex;flex-direction:column;gap:16px;min-width:0}
+    .visual-photo{position:relative;overflow:hidden;margin:0;border:1px solid var(--line);border-radius:22px;background:#e8efeb;box-shadow:0 10px 28px rgba(24,63,59,.07);isolation:isolate}
+    .visual-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+    .visual-photo:hover img{transform:scale(1.035)}
+    .visual-photo figcaption{position:absolute;inset:auto 0 0;padding:38px 15px 13px;background:linear-gradient(180deg,transparent,rgba(12,35,32,.78));display:flex;flex-direction:column;gap:4px;color:#fff}
+    .visual-photo figcaption span{font:700 17px Georgia,serif;text-shadow:0 1px 5px rgba(0,0,0,.25)}
+    .visual-photo figcaption a{font-size:10px;color:rgba(255,255,255,.82);text-decoration:underline;text-underline-offset:2px;width:max-content;max-width:100%}
+    .about-photo,.market-photo{height:238px}
+    .wide-photo{height:258px;margin:0 0 24px}
+    .wide-photo img{object-position:center 48%}
+    .photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:0 0 26px}
+    .photo-tile{height:218px}
+    .photo-tile img{object-position:center}
+    .photo-tile figcaption span{font-size:16px}
+    .extract-photo{height:350px;min-height:0;padding:0;display:block}
+    .extract-photo img{position:absolute;inset:0}
     .soft{background:var(--cream)}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .founder-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:790px}
@@ -126,6 +142,7 @@
       .hero-grid,.about-grid,.extract{grid-template-columns:1fr}
       .hero{padding:55px 0}.logo-panel{min-height:300px}.logo-panel img{width:min(100%,270px)}
       .cards{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}
+      .wide-photo{height:230px}.photo-tile{height:190px}.extract-photo{height:300px}
       .steps{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}
       .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
       .footer-grid{grid-template-columns:1fr 1fr}
@@ -136,6 +153,9 @@
       .hero-grid{gap:30px}h1{font-size:42px}.lead{font-size:16px}
       section{padding:60px 0}.cards,.product-grid,.steps,.checklist,.footer-grid{grid-template-columns:1fr}
       .cta{padding:30px 24px;align-items:flex-start;flex-direction:column}
+.photo-grid{grid-template-columns:1fr}
+      .about-photo,.market-photo{height:210px}.wide-photo{height:205px}.photo-tile{height:205px}.extract-photo{height:260px}
+      .visual-photo figcaption span{font-size:15px}.visual-photo figcaption a{font-size:9px}
       .stat{padding:18px 8px}.stat strong{font-size:22px}
     }
     @media(prefers-reduced-motion:reduce){
@@ -202,16 +222,22 @@
           <p>Founded in 2015 by Harsh Rajdev and Dr. Pankaj Sharma, Ayurved Oushadha Dhara began by bringing established South Indian Ayurvedic brands to North India. Over time, the business expanded into manufacturing, product development and international trade. AOD serves domestic and international business customers through its own brand and customer-brand manufacturing solutions.</p>
           <p>In 2019, AOD established its own manufacturing unit. Its portfolio includes classical and proprietary Ayurvedic products, with formulation and customer-specific development supported by experienced Ayurvedic medical professionals.</p>
         </div>
-        <div class="highlight">
-          <h3>What AOD brings together</h3>
-          <ul>
-            <li>Manufacturing capabilities and applicable licences for relevant product categories</li>
-            <li>Experienced Ayurvedic medical professionals and formulation support</li>
-            <li>In-house aqueous herbal extraction in liquid and dry powder forms</li>
-            <li>Batch-wise quality processes, testing and documentation, as applicable</li>
-            <li>Flexible manufacturing, packaging and private-label solutions</li>
-            <li>Export experience, including Russia, Kazakhstan and other CIS markets</li>
-          </ul>
+        <div class="about-aside">
+          <div class="highlight">
+            <h3>What AOD brings together</h3>
+            <ul>
+              <li>Manufacturing capabilities and applicable licences for relevant product categories</li>
+              <li>Experienced Ayurvedic medical professionals and formulation support</li>
+              <li>In-house aqueous herbal extraction in liquid and dry powder forms</li>
+              <li>Batch-wise quality processes, testing and documentation, as applicable</li>
+              <li>Flexible manufacturing, packaging and private-label solutions</li>
+              <li>Export experience, including Russia, Kazakhstan and other CIS markets</li>
+            </ul>
+          </div>
+          <figure class="visual-photo about-photo">
+            <img src="https://images.unsplash.com/photo-1736748580995-1d5faa88ce4d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Close-up of a medicinal plant growing in a natural field in Himachal Pradesh" loading="lazy" decoding="async">
+            <figcaption><span>Medicinal botanicals in nature</span><a href="https://unsplash.com/photos/a-close-up-of-a-flower-in-a-field-AV_Ty_aYUI0" target="_blank" rel="noopener">Photo: Harish Bharti / Unsplash</a></figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -253,6 +279,10 @@
           <h2>Multiple dosage forms. One manufacturing partner.</h2>
           <p>Since establishing its manufacturing unit in 2019, AOD has developed capabilities across a range of Ayurvedic, herbal and cosmetic product formats, supported by quality and packaging processes.</p>
         </div>
+        <figure class="visual-photo wide-photo">
+          <img src="https://images.unsplash.com/photo-1748347568194-c8cd8edd27da?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Technician working with stainless-steel processing equipment in an industrial facility" loading="lazy" decoding="async">
+          <figcaption><span>Modern processing environment</span><a href="https://unsplash.com/photos/a-man-works-on-industrial-machinery-xWUNZVW5JOg" target="_blank" rel="noopener">Illustrative photo: TECNIC Bioprocess Solutions / Unsplash</a></figcaption>
+        </figure>
         <div class="cards">
           <article class="card"><div class="icon">✦</div><h3>Tablets & Capsules</h3><p>Classical and proprietary Ayurvedic and herbal formulations in tablet and capsule formats.</p></article>
           <article class="card"><div class="icon">❖</div><h3>Powders & Churna</h3><p>Single-herb and multi-ingredient powders and traditional Ayurvedic preparations.</p></article>
@@ -271,6 +301,20 @@
           <h2>Classical knowledge. Proprietary development.</h2>
           <p>AOD develops and supplies classical and proprietary Ayurvedic products. Formulation work draws on traditional references, practitioner experience, product requirements and ongoing refinement.</p>
         </div>
+        <div class="photo-grid">
+          <figure class="visual-photo photo-tile">
+            <img src="https://images.unsplash.com/photo-1759064716219-ba8c60a7ce07?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Bowls of dried herbs and spices arranged at a traditional market stall" loading="lazy" decoding="async">
+            <figcaption><span>Botanical ingredients</span><a href="https://unsplash.com/photos/bowls-of-dried-herbs-and-spices-at-a-market-stall-Y9IR2aeUwrc" target="_blank" rel="noopener">Photo: Aditya Sethia / Unsplash</a></figcaption>
+          </figure>
+          <figure class="visual-photo photo-tile">
+            <img src="https://images.unsplash.com/photo-1726241966580-709b25078be1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Fresh green basil leaves in a traditional mortar bowl" loading="lazy" decoding="async">
+            <figcaption><span>Traditional herbal preparation</span><a href="https://unsplash.com/photos/a-mortar-bowl-filled-with-fresh-basil-leaves-ETuUnNDr7AQ" target="_blank" rel="noopener">Photo: Danielle Suijkerbuijk / Unsplash</a></figcaption>
+          </figure>
+          <figure class="visual-photo photo-tile">
+            <img src="https://images.unsplash.com/photo-1667904498869-933d459ddb1f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Cinnamon sticks and fresh leaves arranged on a natural wooden surface" loading="lazy" decoding="async">
+            <figcaption><span>Herbs & spices</span><a href="https://unsplash.com/s/photos/ayurveda-herbs" target="_blank" rel="noopener">Photo source: Unsplash</a></figcaption>
+          </figure>
+        </div>
         <div class="product-grid">
           <div class="product"><b>Classical Ayurveda</b><span>Traditional formulations based on established Ayurvedic references.</span></div>
           <div class="product"><b>Proprietary Ayurveda</b><span>Formulations developed through the team's experience and expertise.</span></div>
@@ -282,7 +326,10 @@
 
     <section class="soft" id="extracts">
       <div class="wrap extract">
-        <div class="extract-art" aria-hidden="true"><div class="drop">🌿</div></div>
+        <figure class="extract-art visual-photo extract-photo">
+          <img src="https://images.unsplash.com/photo-1671493228013-328eb74b767b?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Amber glass bottle of essential oil held in soft natural light" loading="lazy" decoding="async">
+          <figcaption><span>Botanical oil & extract inspiration</span><a href="https://unsplash.com/photos/a-person-holding-a-bottle-of-essential-oils-dkuE2EvX034" target="_blank" rel="noopener">Photo: Denise Chan / Unsplash</a></figcaption>
+        </figure>
         <div>
           <div class="kicker">Herbal extract division</div>
           <h2>In-house aqueous herbal extracts</h2>
@@ -339,16 +386,22 @@
           <p>Since 2019, AOD has developed export business in Russia and Kazakhstan, with an expanding focus on customers, doctor recommendations and distributor relationships. The company aims to strengthen its presence in India, Russia and wider CIS markets through pharmacy and distributor partnerships, online marketplaces and direct business relationships.</p>
           <div class="markets"><span class="pill">India</span><span class="pill">Russia</span><span class="pill">Kazakhstan</span><span class="pill">CIS markets</span><span class="pill">International enquiries</span></div>
         </div>
-        <div class="highlight">
-          <h3>Export & technical documentation support</h3>
-          <ul>
-            <li>Certificate of Analysis (COA), where applicable</li>
-            <li>MSDS / SDS and product specifications</li>
-            <li>Ingredient lists and technical product information</li>
-            <li>Export-specific packaging and labelling coordination</li>
-            <li>Registration documentation support, where applicable</li>
-            <li>SGR / EAC-related documentation coordination, subject to product and market requirements</li>
-          </ul>
+        <div class="market-aside">
+          <div class="highlight">
+            <h3>Export & technical documentation support</h3>
+            <ul>
+              <li>Certificate of Analysis (COA), where applicable</li>
+              <li>MSDS / SDS and product specifications</li>
+              <li>Ingredient lists and technical product information</li>
+              <li>Export-specific packaging and labelling coordination</li>
+              <li>Registration documentation support, where applicable</li>
+              <li>SGR / EAC-related documentation coordination, subject to product and market requirements</li>
+            </ul>
+          </div>
+          <figure class="visual-photo market-photo">
+            <img src="https://images.unsplash.com/photo-1639412290613-9acae1500e5b?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A green field of sage herbs growing in rows" loading="lazy" decoding="async">
+            <figcaption><span>Illustrative medicinal herb cultivation</span><a href="https://unsplash.com/photos/a-field-full-of-green-plants-with-lots-of-leaves-0EC98bHKTJw" target="_blank" rel="noopener">Photo: Marina Yalanska / Unsplash</a></figcaption>
+          </figure>
         </div>
       </div>
     </section>
