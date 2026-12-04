@@ -107,6 +107,24 @@
     .product:hover{border-color:rgba(185,153,97,.65);box-shadow:0 10px 24px rgba(24,63,59,.06);transform:translateY(-2px)}
     .product b{display:block;color:var(--green);font:700 18px Georgia,serif;margin-bottom:6px}
     .product span{font-size:13px;color:var(--muted)}
+    .classical-index{margin-top:42px;padding:34px;background:linear-gradient(145deg,#f8f6f0,#edf3ef);border:1px solid #e8e1d3;border-radius:26px}
+    .classical-index-head{max-width:760px;margin:0 0 24px}
+    .classical-index-head h3{font:700 clamp(25px,2.7vw,34px)/1.16 Georgia,serif;color:var(--green);margin:8px 0 10px}
+    .classical-index-head p{font-size:14px;color:var(--muted);margin:0}
+    .classical-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}
+    .classical-group{min-width:0;background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px 20px;box-shadow:0 6px 20px rgba(24,63,59,.035)}
+    .classical-group h4{font:700 19px Georgia,serif;color:var(--green);margin:0 0 3px}
+    .classical-group-note{font-size:11px;color:#8b7b5d;margin:0 0 12px}
+    .classical-group ul{list-style:none;padding:0;margin:0}
+    .classical-group li{padding:9px 0;border-top:1px solid #edf0ec;display:flex;flex-direction:column;gap:2px}
+    .classical-group li:first-child{border-top:0}
+    .classical-group li span{font-size:13px;font-weight:700;color:#294a43}
+    .classical-group li small{font-size:10px;line-height:1.45;color:#75817b}
+    .classical-reference-note{margin-top:17px;padding:14px 16px;background:#fff;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;color:#586963;font-size:12px;line-height:1.55}
+    .classical-reference-note strong{color:var(--green)}
+    .classical-source-links{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-top:14px;font-size:11px;color:#718079}
+    .classical-source-links a{color:var(--green2);text-decoration:underline;text-underline-offset:2px}
+    .classical-text-note{font-size:11px;color:#78837d;margin:10px 0 0}
     .extract{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:center}
     .extract-art{min-height:300px;border:1px solid #e8e1d3;border-radius:28px;background:radial-gradient(circle at 75% 22%,rgba(185,153,97,.22),transparent 30%),linear-gradient(145deg,#e7efea,#f8f5ed);display:grid;place-items:center;padding:30px}
     .extract-art .drop{font-size:100px;filter:drop-shadow(0 10px 10px rgba(28,78,67,.12))}
@@ -165,13 +183,15 @@
       .steps{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}
       .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
       .footer-grid{grid-template-columns:1fr 1fr}
+      .classical-groups{grid-template-columns:repeat(2,minmax(0,1fr))}
       .contact-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
     }
     @media(max-width:560px){
       .wrap{width:min(var(--max),calc(100% - 28px))}
       .brand{flex-basis:auto;gap:10px}.brand img{width:48px;height:54px}.brand-name{font-size:16px}.brand-sub{font-size:8px;letter-spacing:2px;margin-top:6px}
       .hero-grid{gap:30px}h1{font-size:42px}.lead{font-size:16px}
-      section{padding:60px 0}.cards,.product-grid,.steps,.checklist,.footer-grid,.contact-cards{grid-template-columns:1fr}
+      section{padding:60px 0}.cards,.product-grid,.steps,.checklist,.footer-grid,.contact-cards,.classical-groups{grid-template-columns:1fr}
+      .classical-index{padding:22px 18px}
       .cta{padding:30px 24px;align-items:flex-start;flex-direction:column}
 .photo-grid{grid-template-columns:1fr}
       .about-photo,.market-photo{height:210px}.wide-photo{height:205px}.photo-tile{height:205px}.extract-photo{height:260px}
@@ -341,7 +361,30 @@
           <div class="product"><b>Herbal Wellness</b><span>Herbal product concepts and formulations for customer requirements.</span></div>
           <div class="product"><b>Herbal Cosmetics</b><span>Herbal personal-care and cosmetic product categories.</span></div>
         </div>
-      </div>
+              <div class="classical-index" id="classical-index">
+          <div class="classical-index-head">
+            <div class="kicker">Classical Ayurveda Reference Index</div>
+            <h3>Formulations referenced in Ayurvedic classics</h3>
+            <p>A source-attributed index of selected classical formulation names from Charaka Samhita, Ashtanga Hridaya, Sahasrayogam, Bhaishajya Ratnavali and other recognised Ayurvedic reference works.</p>
+          </div>
+          <div class="classical-groups">
+            <article class="classical-group"><h4>Charaka Samhita</h4><p class="classical-group-note">Selected classical references</p><ul><li><span>Chyawanprash Avaleha</span><small>Chikitsa Sthana 1 (1), 62–74</small></li><li><span>Shadanga Paneeya</span><small>Chikitsa Sthana</small></li></ul></article>
+<article class="classical-group"><h4>Ashtanga Hridaya</h4><p class="classical-group-note">Vagbhata</p><ul><li><span>Agastya Haritaki</span><small>Chikitsa Sthana 3/125–130</small></li><li><span>Agastya Haritaki Rasayana</span><small>Chikitsa Sthana 3/125–130</small></li><li><span>Bilwadi Vati</span><small>Uttara Sthana 36/84–85</small></li><li><span>Brahma Rasayana</span><small>Uttara Sthana 39/15–23</small></li></ul></article>
+<article class="classical-group"><h4>Sahasrayogam</h4><p class="classical-group-note">Kashaya, Gutika and other formulation sections</p><ul><li><span>Amritottara Kashaya</span><small>Kashaya Prakarana, p. 4</small></li><li><span>Bharangyadi Kashayam</span><small>Kashaya Prakarana 36; also listed as Bharangyadi Kwatha</small></li><li><span>Dashamoola Katutrayadi Kashaya</span><small>Kashaya Prakarana 107</small></li><li><span>Dhanwantara Gutika</span><small>Gutika Prakarana 56</small></li><li><span>Guduchyadi Kashayam</span><small>Kashaya Prakarana 38</small></li><li><span>Vettumaran Gulika</span><small>Jwaradhikara 147</small></li></ul></article>
+<article class="classical-group"><h4>Bhaishajya Ratnavali</h4><p class="classical-group-note">Govindadasa</p><ul><li><span>Amritarishta</span><small>Jwaradhikara 690–693</small></li><li><span>Arjunarishta</span><small>Hridrogadhikara 73–75</small></li><li><span>Ashwagandharishta</span><small>Murchadhikara 13–19</small></li><li><span>Balarishta</span><small>Vatavyadhyadhikara 569–572</small></li><li><span>Chitraka Haritaki Avaleha</span><small>Nasa Rogadhikara 31–33</small></li><li><span>Chitraka Haritaki Rasayana</span><small>Nasa Rogadhikara 31–33</small></li><li><span>Dashamoola Kwatha</span><small>Kasarogadhikara 380–384</small></li><li><span>Devadaryadi Kwatha</span><small>Strirogadhikara</small></li><li><span>Haridra Khanda</span><small>Shitapitta-Udarda-Kotha Adhikara 12–16</small></li><li><span>Lakshmivilasa Rasa</span><small>Rasayanadhikara 55–68</small></li><li><span>Mrityunjaya Rasa</span><small>Jwaradhikara 409–418</small></li><li><span>Prabhakar Vati</span><small>Hridrogadhikara 67</small></li><li><span>Saindhavadi Taila</span><small>Nadivranadhikara 31</small></li><li><span>Saraswatarishta</span><small>Rasayanadhikara 178–191</small></li><li><span>Shilajitwadi Lauha</span><small>Rajyakshmadhikara 166</small></li><li><span>Trinapanchamoola Kwatha</span><small>Mutrarogadhikara</small></li><li><span>Vyaghri Haritaki</span><small>Kasarogadhikara 43–46</small></li></ul></article>
+<article class="classical-group"><h4>Other classical texts</h4><p class="classical-group-note">Additional source-attributed formulations</p><ul><li><span>Abhraka Bhasma</span><small>Ayurveda Prakasha 2/97–98</small></li><li><span>Arka Yavani</span><small>Arkaprakasha, Shataka 3:7</small></li><li><span>Chandramrita Rasa</span><small>Rasamrita, Rasayogavigyana 9/64–67</small></li><li><span>Chandraprabha Vati</span><small>Sharangadhara Samhita, Madhyama Khanda 7/40–49</small></li><li><span>Gorochanadi Vati</span><small>Vaidya Yoga Ratnavali, Gutika Prakarana 77</small></li><li><span>Godanti Bhasma</span><small>Rasatarangini 11/238</small></li><li><span>Hridayarnava Rasa</span><small>Rasendra Sara Samgraha, Hridrogachikitsa 1–3</small></li><li><span>Kanthakari Avaleha</span><small>Sharangadhara Samhita, Madhyama Khanda 8/5–9</small></li><li><span>Khadiradi Vati</span><small>Yogaratnakara, Kasachikitsa, pp. 353–354</small></li><li><span>Kooshmanda Rasayana</span><small>Sharangadhara Samhita, Madhyama Khanda 8/22–28</small></li><li><span>Lavangadi Vati</span><small>Vaidyak Jeevam, Kasashwasa Chikitsa 7</small></li><li><span>Maha Sudarshan Ghana Vati</span><small>Sharangadhara Samhita, Madhyama Khanda 6/26–36</small></li><li><span>Mallasindhoora</span><small>Siddha Bheshaja Manimala 5/37</small></li><li><span>Navajeevana Rasa</span><small>Ayurveda Sara Samgraha, Rasa Rasayana Prakarana, Ch. 5, p. 382</small></li><li><span>Pathyadi Kashayam</span><small>Sharangadhara Samhita, Madhyama Khanda 2/143–145</small></li><li><span>Pushkaramoolasava</span><small>Gadanigraha, Asavadhikara 6</small></li><li><span>Rasnasaptaka Kwatha</span><small>Sharangadhara Samhita, Madhyama Khanda 2/86–87</small></li><li><span>Sameerapannaga Rasa</span><small>Ayurveda Aushadhi Guna Dharma Shastra, Part IV, p. 88</small></li><li><span>Samshamani Vati</span><small>Siddhayoga Samgraha, Jwaradhikara, p. 183</small></li><li><span>Sanjeevani Vati</span><small>Sharangadhara Samhita, Madhyama Khanda 7/134–137</small></li><li><span>Sarpagandha Ghana Vati</span><small>Siddhayoga Samgraha, Bhrama–Anidra–Unmadarogadhikara</small></li><li><span>Shringa Bhasma</span><small>Rasatarangini 12/104</small></li><li><span>Shwas Kuthar Rasa</span><small>Yogaratnakara, Shwasa Chikitsa, p. 373</small></li><li><span>Sitopaladi Churna</span><small>Sharangadhara Samhita, Madhyama Khanda 6/134–137</small></li><li><span>Swarnamalinivasanta Rasa</span><small>Siddha Bheshaja Manimala, Jwaraprakarana 60–62</small></li><li><span>Talisadi Churna</span><small>Sharangadhara Samhita, Madhyama Khanda 6/130–133</small></li><li><span>Tankana Bhasma</span><small>Rasatarangini 13/79–81</small></li><li><span>Tribhuvana Kirti Rasa</span><small>Yogaratnakara, Jwarachikitsa, p. 241</small></li><li><span>Varunadi Kwatha</span><small>Chakradatta, Ashmari Chikitsa 29</small></li><li><span>Vasakasava</span><small>Gadanigraha, Prayoga Khanda, Asavadhikara 152–154</small></li><li><span>Vasanta Kusumakara Rasa</span><small>Rasendra Sara Samgraha, Rasayana Vajikarana Adhikara 80–85</small></li><li><span>Vishamajwarantaka Lauha</span><small>Rasendra Sara Samgraha, Jwaradhikara 271–277</small></li><li><span>Vyoshadi Vati</span><small>Sharangadhara Samhita, Madhyama Khanda, Uttarastana 7/22–23</small></li></ul></article>
+          </div>
+          <div class="classical-reference-note">
+            <strong>Important catalogue note:</strong> This is a classical-literature reference index, not a live stock or availability list. Listing a formulation does not mean it is currently manufactured, stocked, or supplied by AOD. Exact composition, dosage form, manufacturer, market permissions and availability must be confirmed separately. Some classical preparations may contain mineral or metal ingredients and require specific quality and regulatory assessment.
+          </div>
+          <div class="classical-source-links">
+            <span>Reference basis:</span>
+            <a href="https://ayushportal.nic.in/pdf/ayurveda-guidelines.pdf" target="_blank" rel="noopener">Ministry of AYUSH — Practitioner Guidelines, Appendix: Classical References of Compound Formulations</a>
+            <a href="https://upload.indiacode.nic.in/schedulefile?aid=AC_CEN_12_13_00023_194023_1523353460112&amp;rid=628" target="_blank" rel="noopener">India Code — First Schedule, authoritative Ayurvedic texts</a>
+          </div>
+          <p class="classical-text-note">Additional source texts for chapter-by-chapter indexing include Brihat Bhaishajya Ratnakara, Brihat Nighantu Ratnakara and Ashtanga Sangraha. Their formulation names will be attributed only after checking the relevant edition and exact reference, rather than assigning unverified products to a text.</p>
+        </div>
+</div>
     </section>
 
     <section class="soft" id="extracts">
