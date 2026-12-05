@@ -114,6 +114,21 @@
     .classical-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}
     .classical-group{min-width:0;background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px 20px;box-shadow:0 6px 20px rgba(24,63,59,.035)}
     .classical-group h4{font:700 19px Georgia,serif;color:var(--green);margin:0 0 3px}
+    .classical-accordion{padding:0;overflow:hidden}
+    .classical-accordion summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px 20px;cursor:pointer;user-select:none}
+    .classical-accordion summary::-webkit-details-marker{display:none}
+    .classical-accordion summary::marker{content:""}
+    .classical-accordion-heading{display:flex;flex-direction:column;gap:3px}
+    .classical-accordion-heading strong{font:700 19px Georgia,serif;color:var(--green)}
+    .classical-accordion-heading small{font-size:11px;color:#8b7b5d}
+    .classical-accordion-icon{width:30px;height:30px;flex:0 0 30px;border-radius:50%;border:1px solid #d8c8a9;background:#fbf8f0;position:relative;transition:transform .2s ease,background .2s ease}
+    .classical-accordion-icon::before,.classical-accordion-icon::after{content:"";position:absolute;left:9px;right:9px;top:14px;height:2px;background:var(--green2);border-radius:2px}
+    .classical-accordion-icon::after{transform:rotate(90deg);transition:transform .2s ease}
+    .classical-accordion[open] .classical-accordion-icon{background:var(--leaf);transform:rotate(180deg)}
+    .classical-accordion[open] .classical-accordion-icon::after{transform:rotate(0)}
+    .classical-accordion ul{padding:0 20px 14px;margin:0}
+    .classical-accordion summary:focus-visible{outline:3px solid rgba(185,153,97,.75);outline-offset:-3px;border-radius:14px}
+
     .classical-group-note{font-size:11px;color:#8b7b5d;margin:0 0 12px}
     .classical-group ul{list-style:none;padding:0;margin:0}
     .classical-group li{padding:9px 0;border-top:1px solid #edf0ec;display:flex;flex-direction:column;gap:2px}
@@ -369,7 +384,7 @@
             <p>An index of 65 distinct formulation names transcribed from the Ministry of AYUSH guideline appendix after removing one duplicated Abhraka Bhasma row. Every name below is grouped by the source text and chapter reference printed in that appendix. This is a selected reference index, not an exhaustive catalogue of every formulation in the full classical books.</p>
           </div>
           <div class="classical-groups">
-            <article class="classical-group"><h4>Charaka Samhita</h4><p class="classical-group-note">2 entries cited in the appendix</p><ul><li><span>Chayavanaprasha Avaleha</span><small>Chikitsa Sthana 1 (1), 62–74</small></li><li><span>Shadanga Paneeya</span><small>Chikitsa Sthana</small></li></ul></article>
+            <details class="classical-group classical-accordion"><summary><span class="classical-accordion-heading"><strong>Charaka Samhita</strong><small>2 entries cited in the appendix</small></span><span class="classical-accordion-icon" aria-hidden="true"></span></summary><ul><li><span>Chayavanaprasha Avaleha</span><small>Chikitsa Sthana 1 (1), 62–74</small></li><li><span>Shadanga Paneeya</span><small>Chikitsa Sthana</small></li></ul></details>
             <article class="classical-group"><h4>Ashtanga Hridaya</h4><p class="classical-group-note">4 entries cited in the appendix</p><ul><li><span>Agastya Haritaki</span><small>Chikitsa Sthana 3/125–130</small></li><li><span>Agastya Haritaki Rasayana</span><small>Chikitsa Sthana 3/125–130</small></li><li><span>Bilwadi Vati</span><small>Uttara Sthana 36/84–85</small></li><li><span>Brahma Rasayana</span><small>Uttara Sthana 39/15–23</small></li></ul></article>
             <article class="classical-group"><h4>Sahasrayogam</h4><p class="classical-group-note">7 entries cited in the appendix</p><ul><li><span>Amritottara Kashaya</span><small>Kashaya Prakarana, p. 4</small></li><li><span>Bharangyadi Kashayam</span><small>Kashaya Prakarana 36</small></li><li><span>Bharangyadi Kwatha</span><small>Kashaya Prakarana 36</small></li><li><span>Dashamoola Katutrayadi Kashaya</span><small>Kashaya Prakarana 107</small></li><li><span>Dhanwantara Gutika</span><small>Gutika Prakarana 56</small></li><li><span>Guduchyadi Kashayam</span><small>Kashaya Prakarana 38</small></li><li><span>Vettumaran Gulika</span><small>Jwaradhikara 147</small></li></ul></article>
             <article class="classical-group"><h4>Bhaishajya Ratnavali</h4><p class="classical-group-note">17 entries cited in the appendix</p><ul><li><span>Amritarishta</span><small>Jwaradhikara 690–693</small></li><li><span>Arjunarishta</span><small>Hridrogadhikara 73–75</small></li><li><span>Ashwagandharishta</span><small>Murchadhikara 13–19</small></li><li><span>Balarishta</span><small>Vatavyadhyadhikara 569–572</small></li><li><span>Chitraka Haritaki Avaleha</span><small>Nasa Rogadhikara 31–33</small></li><li><span>Chitraka Haritaki Rasayana</span><small>Nasa Rogadhikara 31–33</small></li><li><span>Dashamoola Kwatha</span><small>Kasarogadhikara 380–384</small></li><li><span>Devadaryadi Kwatha</span><small>Strirogadhikara 380–384</small></li><li><span>Haridra Khanda</span><small>Shitapitta-Udarda-Kotha Adhikara 12–16</small></li><li><span>Lakshmivilasa Rasa</span><small>Rasayanadhikara 55–68</small></li><li><span>Mrityunjaya Rasa</span><small>Jwaradhikara 409–418</small></li><li><span>Prabhakar Vati</span><small>Hridrogadhikara 67</small></li><li><span>Saindhavadi Taila</span><small>Nadivranadhikara 31</small></li><li><span>Saraswatarishta</span><small>Rasayanadhikara 178–191</small></li><li><span>Shilajitwadi Lauha</span><small>Rajyakshmadhikara 166</small></li><li><span>Trinapanchamoola Kwatha</span><small>Mutrarogadhikara</small></li><li><span>Vyaghri Haritaki</span><small>Kasarogadhikara 43–46</small></li></ul></article>
