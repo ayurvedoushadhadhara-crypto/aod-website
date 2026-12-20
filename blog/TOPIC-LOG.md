@@ -12,7 +12,11 @@ Last updated: 2026-12-20
 | Turmeric / Curcuma longa | Single herb | turmeric-aqueous-extract | Updated 2026-12-20 |
 | Tulsi / Ocimum tenuiflorum | Single herb | tulsi-aqueous-extract | Published 2026-12-20 |
 | Neem / Azadirachta indica | Single herb | neem-aqueous-extract | Published 2026-12-20 |
+| Brahmi / Bacopa monnieri | Single herb | brahmi-aqueous-extract | Published 2026-12-20 |
+| Shatavari / Asparagus racemosus | Single herb | shatavari-aqueous-extract | Published 2026-12-20 |
+| Guduchi / Tinospora cordifolia | Single herb | guduchi-aqueous-extract | Published 2026-12-20 |
+| Arjuna / Terminalia arjuna | Single herb | arjuna-bark-aqueous-extract | Published 2026-12-20 |
 
 ## Editorial rule for future runs
 
-Inspect this file and the live blog directory before selecting topics. Do not repeat any single-herb topic already listed. Triphala is a multi-herb blend and should be categorised separately. Select four fresh single herbs per run, verify taxonomy and plant part from authoritative botanical sources, verify article-specific source material and photo licence/attribution, and append the new topics only after successful publication. Do not invent AOD specifications, ratios, standardisation, certifications, MOQ, pricing, stock or approvals.
+Before selecting topics, inspect the actual GitHub blog directory and all existing article subjects, then read this log. Do not repeat any published single-herb topic. Triphala is a multi-herb blend and is categorised separately. Select four fresh single herbs per run, verify taxonomy and plant part from authoritative botanical sources, verify article-specific evidence and image licence/attribution, and append topics only after successful publication. Do not invent AOD specifications, ratios, standardisation, certifications, MOQ, pricing, stock or approvals.
