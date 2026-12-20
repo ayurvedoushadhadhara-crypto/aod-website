@@ -2,6 +2,15 @@
 
 Last updated: 2026-12-20
 
+## New articles published 2026-12-20
+
+| Topic | Type | URL slug | Status |
+|---|---|---|---|
+| Punarnava / Boerhavia diffusa | Single herb — dried root | punarnava-aqueous-extract | Published; article and index verified |
+| Moringa / Moringa oleifera | Single herb — leaves | moringa-leaf-aqueous-extract | Published; article and index verified |
+| Kalmegh / Andrographis paniculata | Single herb — dried aerial parts | kalmegh-aqueous-extract | Published; article and index verified |
+| Vasaka / Justicia adhatoda | Single herb — leaves | vasaka-leaf-aqueous-extract | Published; article and index verified |
+
 ## Published / already present topics
 
 | Topic | Type | URL slug | Status |
