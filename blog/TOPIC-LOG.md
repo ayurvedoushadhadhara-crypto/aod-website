@@ -29,3 +29,14 @@ Last updated: 2026-12-20
 ## Editorial rule for future runs
 
 Before selecting topics, inspect the actual GitHub blog directory and all existing article subjects, then read this log. Do not repeat any published single-herb topic. Triphala is a multi-herb blend and is categorised separately. Select four fresh single herbs per run, verify taxonomy and plant part from authoritative botanical sources, verify article-specific evidence and image licence/attribution, and append topics only after successful publication. Do not invent AOD specifications, ratios, standardisation, certifications, MOQ, pricing, stock or approvals.
+
+## New articles published 2026-12-21
+
+| Topic | Type | URL slug | Status |
+|---|---|---|---|
+| Yashtimadhu / Glycyrrhiza glabra | Single herb — roots and stolons | yashtimadhu-licorice-aqueous-extract | Published to GitHub; image licence needs independent page-level confirmation |
+| Manjistha / Rubia cordifolia | Single herb — dried root | manjistha-root-aqueous-extract | Published and fetched from GitHub |
+| Guggul / Commiphora wightii | Oleo-gum-resin exudate; aqueous gum fraction caveat | guggul-oleo-gum-resin-aqueous-extract | Published and fetched from GitHub |
+| Shankhpushpi / Convolvulus prostratus | Whole plant; synonym C. pluricaulis in medicinal source | shankhpushpi-whole-plant-aqueous-extract | Published and fetched from GitHub |
+
+Editorial notes: Guggul article explicitly distinguishes water-soluble gum fractions from lipophilic resin/guggulsterones and does not claim standardisation. Shankhpushpi article flags vernacular-name ambiguity and limits scope to the Convolvulus source. Public deployment/live rendering has not been independently verified.
