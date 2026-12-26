@@ -40,3 +40,10 @@ Before selecting topics, inspect the actual GitHub blog directory and all existi
 | Shankhpushpi / Convolvulus prostratus | Whole plant; synonym C. pluricaulis in medicinal source | shankhpushpi-whole-plant-aqueous-extract | Published and fetched from GitHub |
 
 Editorial notes: Guggul article explicitly distinguishes water-soluble gum fractions from lipophilic resin/guggulsterones and does not claim standardisation. Shankhpushpi article flags vernacular-name ambiguity and limits scope to the Convolvulus source. Public deployment/live rendering has not been independently verified.
+
+
+## New article published 2026-12-27
+
+| Topic | Type | URL slug | Status |
+|---|---|---|---|
+| Haritaki / Terminalia chebula | Single herb — pericarp of dried ripe fruit | haritaki-fruit-aqueous-extract | Published to GitHub; article, index and SEO metadata added |
