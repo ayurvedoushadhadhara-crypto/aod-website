@@ -36,3 +36,12 @@ Scope: GitHub `blog/` directory and every article linked from `blog/index.html`.
 ## Ongoing maintenance
 
 At every scheduled run, inspect the current directory, index and topic log again. Re-audit only where content or SEO requirements have changed; do not repeatedly append duplicate keyword blocks. Continue choosing new single-herb topics only after checking the repository. Triphala remains categorised as a multi-herb blend.
+
+
+## Audit update — 2026-12-27
+
+| Article | Metadata | Open Graph | Article schema | FAQ schema | B2B copy | Related links | Status |
+|---|---|---|---|---|---|---|---|
+| Haritaki fruit | Added | Added | Added | Added | Added | Added | Source references, botanical scope, image attribution and licence included; GitHub fetch verification pending deployment |
+
+Haritaki uses the accepted Kew name *Terminalia chebula* Retz. and identifies fruit pericarp as the scoped material. USP fruit and dry-extract monographs are cited separately; their assay criteria are not represented as AOD product specifications. Image attribution is to Salil Kumar Mukherjee under CC BY-SA 4.0.
